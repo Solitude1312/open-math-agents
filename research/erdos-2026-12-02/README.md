@@ -31,6 +31,7 @@ The linked notes give the scope and assumptions. Numerical searches retain their
 - [700](700/finding.md)
 - [778](778/finding.md)
 - [811](811/finding.md)
+- [813](813/finding.md)
 - [840](840/finding.md)
 - [850](850/finding.md)
 - [881](881/finding.md)
